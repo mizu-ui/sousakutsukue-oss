@@ -1,0 +1,12 @@
+arb-dir: lib/l10n
+template-arb-file: app_ja.arb
+output-localization-file: app_localizations.dart
+output-class: AppLocalizations
+output-dir: lib/l10n
+nullable-getter: true
+header: "// ignore_for_file: deprecated_member_use"
+preferred-supported-locales:
+  - ja
+  - en
+  - zh_Hant
+untranslated-messages-file: build/l10n_untranslated.json

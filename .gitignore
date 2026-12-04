@@ -1,0 +1,32 @@
+# Build & tool outputs
+build/
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+mvp/build/
+mvp/.dart_tool/
+mvp/.flutter-plugins
+mvp/.flutter-plugins-dependencies
+mvp/windows/flutter/ephemeral/
+mvp/android/.gradle/
+mvp/android/local.properties
+
+# Local manuscript databases, backups, and user settings (NEVER commit)
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+*.bak
+connection.json
+test-output/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
