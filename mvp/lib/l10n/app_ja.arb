@@ -1,0 +1,1216 @@
+{
+  "@@locale": "ja",
+  "appTitle": "創作机",
+  "appEvaluationTitle": "創作机 v0.1.3 評価版",
+  "appProjectValidationTitle": "創作机 プロジェクト検証",
+  "commonCancel": "取消",
+  "commonCancelAction": "キャンセル",
+  "commonClose": "閉じる",
+  "commonConfirm": "確定",
+  "commonSave": "保存",
+  "commonDelete": "削除",
+  "commonRename": "名前を変更",
+  "commonMove": "移動",
+  "commonMoveUp": "上へ",
+  "commonMoveDown": "下へ",
+  "commonBack": "戻る",
+  "commonExecute": "実行",
+  "commonRetry": "再試行",
+  "commonName": "名前",
+  "commonWork": "作品",
+  "commonDocument": "文書",
+  "commonFolder": "フォルダ",
+  "commonWorkRoot": "作品の直下",
+  "commonWorkRootShort": "作品直下",
+  "commonTrash": "ごみ箱",
+  "commonMoveToTrash": "ごみ箱へ",
+  "commonEdit": "編集",
+  "commonReference": "参照",
+  "commonProcessing": "処理中…",
+  "commonUnknown": "不明",
+  "settingsTitle": "設定",
+  "appearanceSettingsTitle": "外観の設定",
+  "appearanceSystem": "システム設定に従う",
+  "appearanceLight": "ライト",
+  "appearanceDark": "ダーク",
+  "appearanceSaveFailed": "外観の設定を保存できませんでした。",
+  "languageSettingsTitle": "表示言語",
+  "languageSystem": "OS設定に従う",
+  "languageJapanese": "日本語",
+  "languageEnglish": "English",
+  "languageTraditionalChinese": "繁體中文",
+  "languageSaveFailed": "表示言語の設定を保存できませんでした。",
+  "settingsMenuTooltip": "ファイルと設定",
+  "settingsLanguageAndAppearance": "表示言語と外観",
+  "libraryOpenFailedWithError": "ライブラリを開けませんでした。\n{error}",
+  "@libraryOpenFailedWithError": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "libraryOpenFailedTitle": "ライブラリを開けませんでした",
+  "libraryOpenFailedHint": "元のファイルは保持されます。開くファイルまたは復旧方法を選んでください。",
+  "libraryOpenTitle": "ライブラリを開く",
+  "libraryReregisterTitle": "台帳を再登録しますか？",
+  "libraryReregisterBody": "選択したDB: {name}\n現在の台帳は保持し、別名の台帳に登録します。",
+  "@libraryReregisterBody": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "libraryInspectAndReregister": "検査して再登録",
+  "libraryRestoreFromBackup": "SQLiteバックアップから復元",
+  "libraryCreateRecoveryTitle": "空の復旧用ライブラリを作成しますか？",
+  "libraryCreateRecoveryBody": "別名で作成し、選択先を変更します。元のファイルは保持されます。",
+  "libraryCreateWithNewName": "別名で作成",
+  "libraryCreateRecoveryButton": "空の復旧用ライブラリを作成",
+  "statusSaved": "保存済み",
+  "statusSaving": "保存中",
+  "statusDraftRestoredUnsaved": "下書きを復元・未保存",
+  "statusDraftConflicted": "以前の版の下書き・元原稿との競合あり",
+  "statusAiProposalSynced": "AI変更案を同期済み",
+  "statusSaveFailedKeptDraft": "保存失敗・下書き保持: {detail}",
+  "@statusSaveFailedKeptDraft": {
+    "placeholders": {
+      "detail": {}
+    }
+  },
+  "statusSaveConflictKeptDraft": "保存競合・下書き保持",
+  "statusDraftSavedUnsaved": "下書き保存済み・未保存",
+  "statusDraftWriteFailed": "下書き書込み失敗: {detail}",
+  "@statusDraftWriteFailed": {
+    "placeholders": {
+      "detail": {}
+    }
+  },
+  "statusSaveAndDraftFailed": "保存失敗: {saveError}／下書き書込み失敗: {draftError}",
+  "@statusSaveAndDraftFailed": {
+    "placeholders": {
+      "draftError": {},
+      "saveError": {}
+    }
+  },
+  "statusComposingUnsaved": "未保存・変換を確定してから保存してください。",
+  "deskEditingTitle": "編集中：{name}",
+  "@deskEditingTitle": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "deskDocumentListTooltip": "文書一覧",
+  "deskProjectListTooltip": "プロジェクト一覧",
+  "deskTitleSearchTooltip": "文書タイトル検索",
+  "deskWorkSearchTooltip": "作品全体を検索",
+  "deskDocFindTooltip": "文書内検索",
+  "deskAiProposalsTooltip": "AI変更案",
+  "deskReplaceTooltip": "文字列を置換",
+  "deskExpandCollapseTooltip": "開閉",
+  "deskOpenInReference": "参照に開く",
+  "deskSelectWorkHint": "作品を選択",
+  "deskNewWork": "新しい作品",
+  "deskNewFolder": "新しいフォルダ",
+  "deskNewDocument": "新しい文書",
+  "deskWorkActionsTooltip": "作品の操作",
+  "deskRenameWork": "作品名を変更",
+  "deskTrashWork": "作品をごみ箱へ",
+  "deskMoveDestination": "移動先",
+  "deskEmptySelectDocument": "執筆する文書を選択",
+  "deskEmptyNoWorksInProject": "このプロジェクトに表示できる作品はありません",
+  "deskEmptyCreateWorkToStart": "作品を作成して執筆を始める",
+  "deskCharacterCountSuffix": " 字",
+  "deskSplitClose": "分割を解除",
+  "deskSplitOpen": "左右分割",
+  "deskReturnToEditor": "執筆に戻る",
+  "deskShowReference": "参照を表示",
+  "deskCloseTab": "タブを閉じる",
+  "deskCloseReferenceTab": "参照タブを閉じる",
+  "deskReferenceReadOnlyHeader": "参照（読み取り専用） · {title}",
+  "@deskReferenceReadOnlyHeader": {
+    "placeholders": {
+      "title": {}
+    }
+  },
+  "deskWriteFromHere": "ここから執筆",
+  "deskOpenLink": "リンクを開く",
+  "deskImeReconvert": "再変換",
+  "menuImportLegacySqlite": "旧SQLiteを取り込む",
+  "menuExportSqlite": "SQLiteを書き出す",
+  "menuRestoreExportedSqlite": "出力したSQLiteから復元",
+  "menuSwitchLibrary": "ライブラリを切り替える",
+  "menuEditDefaultCategories": "デフォルト分類を編集",
+  "menuAddBookmark": "しおりを追加",
+  "menuBookmarkList": "しおり一覧",
+  "menuPreviousEditPos": "前の編集位置へ戻る",
+  "menuNextEditPos": "次の編集位置へ進む",
+  "menuRecentEditPos": "最近の編集位置",
+  "menuResumeFromDraft": "下書きから再開",
+  "menuDocumentHistory": "本文の履歴",
+  "menuRescueTextToTxt": "現在の本文をTXTへ退避",
+  "menuCheckSqliteIntegrity": "SQLiteの整合性を検査",
+  "msgSqliteIntegrityPassed": "SQLiteの整合性検査を通過しました。",
+  "msgWorkChanged": "作業中の作品が変わりました。",
+  "msgFinishImeAndSave": "日本語変換を確定し、保存が完了してから操作してください。",
+  "msgSaveTargetDocFirst": "対象の編集中の文書を保存してから操作してください。",
+  "msgDocRevisionChanged": "開いている文書の版が変わりました。文書を開き直してください。",
+  "msgReplaceCompleted": "{docCount}文書の{matchCount}件を変更しました。",
+  "@msgReplaceCompleted": {
+    "placeholders": {
+      "docCount": {},
+      "matchCount": {}
+    }
+  },
+  "msgReplaceSaveFailed": "置換を保存できませんでした。対象文書の置換は中止しました。",
+  "msgRevisionRestored": "第{revision}版の本文を復元しました。",
+  "@msgRevisionRestored": {
+    "placeholders": {
+      "revision": {}
+    }
+  },
+  "msgHistoryLoadOrRestoreFailed": "履歴を読み込めないか、復元を保存できませんでした。",
+  "msgBodyChangedAfterSearch": "検索後に本文が変わりました。もう一度検索してください。",
+  "msgWaitImeOrSaveBeforeSwitch": "日本語変換または保存が完了してから切り替えてください。",
+  "msgDraftWriteErrorRescue": "下書きを書き込めません。再試行するか、本文を別ファイルへ退避してください。",
+  "msgOpenDocInfoWriteFailed": "開いている文書の情報を書き込めません。",
+  "msgFinishImeBeforeSwitch": "日本語変換を確定してから切り替えてください。",
+  "msgCheckLinkSourceRange": "リンク元の範囲を確認してください。",
+  "msgTargetProjectUnknown": "宛先の所属プロジェクトを確認できません。",
+  "msgTargetProjectUnregistered": "宛先のプロジェクトは未登録です。",
+  "msgSourceProjectUnregistered": "参照元のプロジェクトは未登録です。",
+  "msgDocMissingOrTrashed": "文書が見つからないか、ごみ箱にあります。",
+  "msgBrokenLinkDeleted": "リンク切れです。参照先または参照元が削除されています。",
+  "msgReferencePositionUncertain": "参照位置を確定できません。対象文書の参照一覧を確認してください。",
+  "msgCheckPosition": "位置を確認してください。",
+  "dialogRestoreFromTrash": "ごみ箱から復元",
+  "trashWorkPrefix": "作品 · {name}",
+  "@trashWorkPrefix": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "msgRestoreParentFolderFirst": "先に親フォルダを復元してください。",
+  "msgRestoreWorkFirst": "先に作品をごみ箱から復元してください。",
+  "msgRestoreDocOrParentFirst": "先に文書または親フォルダをごみ箱から復元してください。",
+  "dialogImportLegacySummary": "{works}作品・{items}文書\n{warnings}",
+  "@dialogImportLegacySummary": {
+    "placeholders": {
+      "items": {},
+      "warnings": {},
+      "works": {}
+    }
+  },
+  "buttonImportAsCopy": "複製として取込",
+  "buttonImportNormal": "通常取込",
+  "msgImportResult": "取込結果: {count}作品。既存の取込結果はそのまま表示します。",
+  "@msgImportResult": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "msgSqliteExportedAndroid": "選択した保存先にSQLiteを書き出しました。",
+  "msgSqliteExtRequired": ".db または .db.bak を指定してください。",
+  "msgSqliteExportedPath": "SQLiteを出力しました。\n{path}",
+  "@msgSqliteExportedPath": {
+    "placeholders": {
+      "path": {}
+    }
+  },
+  "msgTextRescuedPath": "本文を退避しました。\n{path}",
+  "@msgTextRescuedPath": {
+    "placeholders": {
+      "path": {}
+    }
+  },
+  "dialogDefaultCategoriesTitle": "デフォルト分類",
+  "dialogAddCategory": "分類を追加",
+  "dialogRenameCategory": "分類名を変更",
+  "buttonResetToDefault": "標準に戻す",
+  "msgNoEditPosToMove": "移動できる編集位置はありません。",
+  "msgNoRecentEditPos": "最近の編集位置はまだありません。",
+  "msgPositionUnknown": "位置を確認できません",
+  "msgCannotOpenDocument": "この文書は開けません。",
+  "msgBodyChangedRecheckBookmark": "本文が変わりました。位置を確かめてからしおりを追加してください。",
+  "msgBookmarkWriteFailed": "しおりを書き込めません。",
+  "dialogRenameBookmark": "しおり名を変更",
+  "bookmarkEmpty": "しおりはありません。",
+  "bookmarkStatusCheck": "位置を確認してください",
+  "bookmarkStatusValid": "有効",
+  "bookmarkStatusVerifyOnJump": "移動時に照合",
+  "bookmarkDeletedDoc": "削除済み文書",
+  "bookmarkNoDoc": "文書なし",
+  "bookmarkActionsTooltip": "しおり操作 · {name}",
+  "@bookmarkActionsTooltip": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "bookmarkOpenInEditor": "編集で開く",
+  "bookmarkOpenInReference": "参照で開く",
+  "bookmarkResetToCurrent": "現在位置へ再設定",
+  "bookmarkNameOptional": "名前（省略可）",
+  "lineStatus": "現在 {current}行目 / 全{total}行",
+  "@lineStatus": {
+    "placeholders": {
+      "current": {},
+      "total": {}
+    }
+  },
+  "previewSingleLine": "行 {line}",
+  "@previewSingleLine": {
+    "placeholders": {
+      "line": {}
+    }
+  },
+  "previewLineRange": "行 {start}〜{end}",
+  "@previewLineRange": {
+    "placeholders": {
+      "end": {},
+      "start": {}
+    }
+  },
+  "previewJumpUnselected": "変更 #{number}（未採用・原文保持）· {lineText}",
+  "@previewJumpUnselected": {
+    "placeholders": {
+      "lineText": {},
+      "number": {}
+    }
+  },
+  "previewJumpDeletionBoundary": "変更 #{number}（削除境界）· {lineText}",
+  "@previewJumpDeletionBoundary": {
+    "placeholders": {
+      "lineText": {},
+      "number": {}
+    }
+  },
+  "previewJumpAdopted": "変更 #{number}（採用）· {lineText}",
+  "@previewJumpAdopted": {
+    "placeholders": {
+      "lineText": {},
+      "number": {}
+    }
+  },
+  "findMatchCountZero": "0件",
+  "findPrevTooltip": "前の一致",
+  "findNextTooltip": "次の一致",
+  "findCloseTooltip": "検索を閉じる",
+  "workFindContinueFailed": "検索を続けられませんでした。もう一度検索してください。",
+  "workFindRunTooltip": "作品を検索",
+  "workFindCloseTooltip": "作品検索を閉じる",
+  "workFindCancel": "検索を中断",
+  "workFindNoMatches": "この範囲に一致はありません。",
+  "workFindDocHitCount": "{title} · 文書内 {count}件",
+  "@workFindDocHitCount": {
+    "placeholders": {
+      "count": {},
+      "title": {}
+    }
+  },
+  "workFindLoadMore": "次の結果を読み込む",
+  "titlePaletteNoMatches": "一致する文書はありません。",
+  "titlePaletteOpenRefTooltip": "参照で開く · {name}",
+  "@titlePaletteOpenRefTooltip": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "replaceImeError": "検索・置換文字列の日本語変換を確定してください。",
+  "replacePreviewFailed": "プレビューを作成できませんでした。",
+  "replaceVerbDelete": "削除",
+  "replaceVerbReplace": "置換",
+  "replaceConfirmTitle": "{verb}を実行しますか",
+  "@replaceConfirmTitle": {
+    "placeholders": {
+      "verb": {}
+    }
+  },
+  "replaceConfirmBody": "{docCount}文書の{matchCount}件を{verb}します。変更前の本文と内部参照は履歴に残ります。",
+  "@replaceConfirmBody": {
+    "placeholders": {
+      "docCount": {},
+      "matchCount": {},
+      "verb": {}
+    }
+  },
+  "replaceConfirmNotationWarning": "\n記法に要確認箇所があります。プレビューの文字列をそのまま保存します。",
+  "replaceConfirmExecute": "{verb}を実行",
+  "@replaceConfirmExecute": {
+    "placeholders": {
+      "verb": {}
+    }
+  },
+  "replaceDocHitCount": "{name} · {count}件",
+  "@replaceDocHitCount": {
+    "placeholders": {
+      "count": {},
+      "name": {}
+    }
+  },
+  "replaceBeforePrefix": "前  {excerpt}",
+  "@replaceBeforePrefix": {
+    "placeholders": {
+      "excerpt": {}
+    }
+  },
+  "replaceAfterPrefix": "後  {excerpt}",
+  "@replaceAfterPrefix": {
+    "placeholders": {
+      "excerpt": {}
+    }
+  },
+  "replaceNotationWarningCount": "記法の要確認 {count}件",
+  "@replaceNotationWarningCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "replaceSearchLabel": "検索文字列",
+  "replaceReplacementLabel": "置換後の文字列",
+  "replaceScopeCurrentDoc": "現在の文書",
+  "replaceScopeWholeWork": "作品全体",
+  "replaceSummaryCounts": "{matchCount}件 / {docCount}文書",
+  "@replaceSummaryCounts": {
+    "placeholders": {
+      "docCount": {},
+      "matchCount": {}
+    }
+  },
+  "replaceSummaryFirstMatchNote": " · 各文書の最初の一致付近",
+  "replacePreviewButton": "プレビュー",
+  "replaceReviewButton": "置換を確認",
+  "historyRevisionLabel": "第{revision}版",
+  "@historyRevisionLabel": {
+    "placeholders": {
+      "revision": {}
+    }
+  },
+  "historyRevisionCurrentLabel": "第{revision}版（現在）",
+  "@historyRevisionCurrentLabel": {
+    "placeholders": {
+      "revision": {}
+    }
+  },
+  "historyRevisionBodyTitle": "第{revision}版の本文",
+  "@historyRevisionBodyTitle": {
+    "placeholders": {
+      "revision": {}
+    }
+  },
+  "historyRestoreAsNewRevision": "この版を新しい版として復元",
+  "backlinksHeader": "この文書の参照元",
+  "backlinksEmpty": "参照元はありません。",
+  "backlinksWholeDocument": "文書全体",
+  "backlinksAnchorLost": "アンカー消失",
+  "backlinksCannotOpenDoc": "文書を開けません",
+  "backlinksCountLabel": "参照元 {count}件",
+  "@backlinksCountLabel": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "refStatusActive": "正常",
+  "refStatusNeedsReview": "要確認",
+  "refStatusRangeLost": "参照範囲消失",
+  "refSelectLinkSourceRange": "本文のリンク元範囲を選択してください。",
+  "refMenuTooltip": "内部リンク・アンカー",
+  "refCreateAnchor": "アンカーを作成",
+  "refAnchorList": "アンカー一覧",
+  "refAddInternalLink": "内部リンクを追加",
+  "refInternalLinkList": "内部リンク一覧",
+  "refSelectAnchorRange": "本文のアンカー範囲を選択してください。",
+  "refAnchorNameLabel": "アンカー名",
+  "refSelectLinkOrOpenList": "本文でリンクの位置を選ぶか、内部リンク一覧から開いてください。",
+  "refListEmpty": "登録がありません。",
+  "refRenameShort": "改名",
+  "refChangeTarget": "リンク先変更",
+  "refReassignSelection": "選択範囲に再指定",
+  "refUnlink": "解除",
+  "refBrokenDocMissing": "リンク切れ（文書が見つからないか、ごみ箱にあります）",
+  "refBrokenAnchorMissing": "{label} / リンク切れ（アンカーがありません）",
+  "@refBrokenAnchorMissing": {
+    "placeholders": {
+      "label": {}
+    }
+  },
+  "refTargetDialogTitle": "内部リンクの移動先",
+  "refLinkToWholeDoc": "文書全体にリンク",
+  "refSelectAnchorHint": "アンカーを選択",
+  "reviewScreenTitle": "AI変更案のレビューと適用",
+  "reviewRefreshTooltip": "最新状態に更新",
+  "reviewEmptyMessage": "この作品（またはライブラリ）にはAI変更案がまだ登録されていません。",
+  "reviewOperationError": "操作中にエラーが発生しました: {error}",
+  "@reviewOperationError": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "reviewReasonOptional": "理由（任意）",
+  "reviewConfirmFullApplyTitle": "全文適用の確認",
+  "reviewConfirmPartialApplyTitle": "選択部分適用の確認",
+  "reviewConfirmApplyBody": "以下の注意があります。このまま正式原稿へ反映しますか？\n\n{notes}",
+  "@reviewConfirmApplyBody": {
+    "placeholders": {
+      "notes": {}
+    }
+  },
+  "reviewConfirmApplyButton": "適用する",
+  "reviewCreateDocSuccess": "新規文書「{title}」を正式登録しました。",
+  "@reviewCreateDocSuccess": {
+    "placeholders": {
+      "title": {}
+    }
+  },
+  "reviewFullApplySuccess": "「{title}」へ変更案を全文適用しました。",
+  "@reviewFullApplySuccess": {
+    "placeholders": {
+      "title": {}
+    }
+  },
+  "reviewPartialApplySuccess": "「{title}」へ選択した {count} 箇所を部分適用しました。",
+  "@reviewPartialApplySuccess": {
+    "placeholders": {
+      "count": {},
+      "title": {}
+    }
+  },
+  "reviewBatchApplyTitle": "複数文書の一括適用",
+  "reviewBatchApplyBody": "未適用の {count} 件の提案を単一トランザクションで一括適用します。途中で1件でも競合・失敗した場合は全件ロールバックされます。実行しますか？",
+  "@reviewBatchApplyBody": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "reviewBatchApplyConfirm": "一括適用する",
+  "reviewBatchApplySuccess": "{count} 件の提案を一括適用しました。",
+  "@reviewBatchApplySuccess": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "reviewRejectTitle": "変更案を不採用にする",
+  "reviewRejectHint": "例：文体が作品と合わないため不採用",
+  "reviewRejectSuccess": "「{title}」の変更案を不採用として記録しました（提案履歴は保持されます）。",
+  "@reviewRejectSuccess": {
+    "placeholders": {
+      "title": {}
+    }
+  },
+  "reviewUndoSuccess": "「{title}」の適用を取り消しました（Undo）。",
+  "@reviewUndoSuccess": {
+    "placeholders": {
+      "title": {}
+    }
+  },
+  "reviewRedoSuccess": "「{title}」の取消を再適用しました（Redo）。",
+  "@reviewRedoSuccess": {
+    "placeholders": {
+      "title": {}
+    }
+  },
+  "reviewConfirmDecisionSuccess": "「{title}」の作者判断を確定しました（過去履歴は保持されます）。",
+  "@reviewConfirmDecisionSuccess": {
+    "placeholders": {
+      "title": {}
+    }
+  },
+  "reviewUnconfirmTitle": "確定の取消",
+  "reviewUnconfirmBody": "過去の確定イベントは削除せず、新しく「確定取消」イベントを追記して未確定状態へ戻します。続行しますか？",
+  "reviewUnconfirmConfirm": "確定を取り消す",
+  "reviewUnconfirmSuccess": "確定を取り消して未確定状態へ戻しました（履歴追記済み）。",
+  "reviewChangeSetListHeader": "AI変更セット一覧（{count}件）",
+  "@reviewChangeSetListHeader": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "reviewChangeSetDrafting": "作業中",
+  "reviewChangeSetMeta": "編集{editCount} / 新規{createCount} · {summary}",
+  "@reviewChangeSetMeta": {
+    "placeholders": {
+      "createCount": {},
+      "editCount": {},
+      "summary": {}
+    }
+  },
+  "reviewSubmittedAt": "\n提出: {time}",
+  "@reviewSubmittedAt": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "reviewLastActionAt": " / 最終: {time}",
+  "@reviewLastActionAt": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "reviewProposalListHeader": "提案文書一覧（{count}件）",
+  "@reviewProposalListHeader": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "reviewBatchApplyButton": "一括適用({count})",
+  "@reviewBatchApplyButton": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "reviewKindCreateDoc": "新規作成案",
+  "reviewKindEditDoc": "本文修正案",
+  "reviewConflictTag": "（競合停止）",
+  "reviewSelectProposalPrompt": "左の一覧から変更案を選択してください。",
+  "reviewRationale": "変更理由: {rationale}",
+  "@reviewRationale": {
+    "placeholders": {
+      "rationale": {}
+    }
+  },
+  "reviewPlacement": "配置先: {folder}（位置: {position}）",
+  "@reviewPlacement": {
+    "placeholders": {
+      "folder": {},
+      "position": {}
+    }
+  },
+  "reviewPositionTail": "末尾",
+  "reviewRevisionCompare": "基準版: rev {baseRev} / 現在DB: rev {currentRev}",
+  "@reviewRevisionCompare": {
+    "placeholders": {
+      "baseRev": {},
+      "currentRev": {}
+    }
+  },
+  "reviewBaseSha": "基準SHA: {sha}",
+  "@reviewBaseSha": {
+    "placeholders": {
+      "sha": {}
+    }
+  },
+  "reviewProposedSha": "提案SHA: {sha}",
+  "@reviewProposedSha": {
+    "placeholders": {
+      "sha": {}
+    }
+  },
+  "reviewConflictBanner": "競合により適用を停止しています:\n{messages}",
+  "@reviewConflictBanner": {
+    "placeholders": {
+      "messages": {}
+    }
+  },
+  "reviewTabDiff": "差分と部分採用",
+  "reviewTabPreview": "完成本文プレビュー・影響",
+  "reviewTabHistory": "作者判断履歴",
+  "reviewApplyAllButton": "全文適用",
+  "reviewApplySelectedButton": "選択部分を適用 ({selected}/{total})",
+  "@reviewApplySelectedButton": {
+    "placeholders": {
+      "selected": {},
+      "total": {}
+    }
+  },
+  "reviewRegisterNewDocButton": "新規文書を正式登録",
+  "reviewRejectButton": "不採用",
+  "reviewUndoButton": "適用を取消 (Undo)",
+  "reviewRedoButton": "再適用 (Redo)",
+  "reviewConfirmButton": "判断を確定",
+  "reviewUnconfirmButton": "確定を取消",
+  "reviewNewDocTitle": "新規文書タイトル: {title}",
+  "@reviewNewDocTitle": {
+    "placeholders": {
+      "title": {}
+    }
+  },
+  "reviewNoDiff": "基準本文と提案本文に差分はありません。",
+  "reviewSelectAllHunks": "全変更を選択",
+  "reviewClearAllHunks": "全選択を解除",
+  "reviewSelectionSummary": "選択中: {selected} / {total} 箇所（未選択 {unselected} 箇所は原文保持）",
+  "@reviewSelectionSummary": {
+    "placeholders": {
+      "selected": {},
+      "total": {},
+      "unselected": {}
+    }
+  },
+  "reviewHunkKindInsert": "追加",
+  "reviewHunkKindDelete": "削除",
+  "reviewHunkKindReplace": "変更",
+  "reviewHunkHeader": "変更 #{number}（{kind} · 行 {start}〜{end}）",
+  "@reviewHunkHeader": {
+    "placeholders": {
+      "end": {},
+      "kind": {},
+      "number": {},
+      "start": {}
+    }
+  },
+  "reviewSelectRangeToHere": "ここまで連続選択",
+  "reviewJumpToPreview": "完成本文で確認",
+  "reviewChipAdopted": "採用",
+  "reviewChipKeepOriginal": "不採用（原文保持）",
+  "reviewInlineDiffPrefix": "行内差分: ",
+  "reviewSelectAtLeastOne": "適用する変更箇所を1件以上選択すると完成本文をプレビューできます。",
+  "reviewAllUnselectedNotice": "現在すべての変更が未選択です（原文保持のプレビューを表示中 · 適用するには1件以上選択してください）",
+  "reviewPreviewSummary": "採用: {selected} 箇所 / 未採用: {unselected} 箇所 / 結果SHA: {sha}",
+  "@reviewPreviewSummary": {
+    "placeholders": {
+      "selected": {},
+      "sha": {},
+      "unselected": {}
+    }
+  },
+  "reviewRefImpactsHeader": "アンカー・内部リンクへの影響（{count}件）",
+  "@reviewRefImpactsHeader": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "reviewRefImpactTitle": "{kind}: {name}",
+  "@reviewRefImpactTitle": {
+    "placeholders": {
+      "kind": {},
+      "name": {}
+    }
+  },
+  "reviewResultBodyHeader": "適用後の完成本文",
+  "reviewHistoryEmpty": "この提案に対する作者判断履歴はまだありません。",
+  "reviewHistoryTime": "日時: {time}",
+  "@reviewHistoryTime": {
+    "placeholders": {
+      "time": {}
+    }
+  },
+  "reviewHistoryConflictCode": "\n競合コード: {code}",
+  "@reviewHistoryConflictCode": {
+    "placeholders": {
+      "code": {}
+    }
+  },
+  "reviewHistoryMemo": "\nメモ: {memo}",
+  "@reviewHistoryMemo": {
+    "placeholders": {
+      "memo": {}
+    }
+  },
+  "proposalStatePending": "未判断",
+  "proposalStateAppliedUnconfirmed": "適用済み・未確定",
+  "proposalStateUndoneUnconfirmed": "取消済み・未確定",
+  "proposalStateRejectedUnconfirmed": "不採用・未確定",
+  "proposalStateAppliedConfirmed": "適用済み・確定",
+  "proposalStateRejectedConfirmed": "不採用・確定",
+  "opApply": "全文適用",
+  "opPartialApply": "部分適用",
+  "opReject": "不採用",
+  "opUndo": "適用取消 (Undo)",
+  "opRedo": "再適用 (Redo)",
+  "opConfirm": "判断確定 (Confirm)",
+  "opUnconfirm": "確定取消 (Unconfirm)",
+  "opConflictBlocked": "競合により停止",
+  "csSummaryDrafting": "AI作業中",
+  "csSummaryAllConfirmed": "全件確定済み",
+  "csSummaryPendingCount": "未判断{count}件",
+  "@csSummaryPendingCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "csSummaryUnconfirmed": "未確定あり",
+  "evalUnsupportedPlatform": "この評価版はWindowsとAndroidに対応しています。",
+  "evalWindowsDataDirError": "Windowsのローカルデータ領域を確認できません。",
+  "evalLaunchFailed": "評価版を起動できませんでした。\n{error}",
+  "@evalLaunchFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "projectFileTypeZip": "作品ZIP",
+  "projectFileTypeLegacySqlite": "旧SQLite",
+  "projectErrConflictSameId": "同じIDの作品が異なる内容で登録されています。既存作品は変更していません。",
+  "projectErrOutputExists": "同名の出力先が既にあります。",
+  "projectErrProcessFile": "選んだファイルを処理できませんでした。対応する形式と空き容量を確認し、選び直してください。\n（{code}）",
+  "@projectErrProcessFile": {
+    "placeholders": {
+      "code": {}
+    }
+  },
+  "projectErrFileAccess": "ファイルにアクセスできませんでした。保存先またはアクセス権を確認してください。\n{message}",
+  "@projectErrFileAccess": {
+    "placeholders": {
+      "message": {}
+    }
+  },
+  "projectErrSelectZip": "創作机の作品ZIPを選んでください。",
+  "projectErrSelectLegacySqlite": "旧ライブラリのSQLiteファイルを選んでください。",
+  "projectNoticeZipImported": "作品ZIPを登録しました。",
+  "projectNoticeZipAlreadyRegistered": "同じ内容の作品が登録済みです。",
+  "projectNoticeAllWorksMigrated": "全作品を照合し、編集用に登録しました。旧DBは保全されています。",
+  "projectInspectLegacyTitle": "旧DBの内容を確認",
+  "projectInspectLegacyBody": "選んだ旧SQLiteの一時コピーを開きます。一時コピーでの編集は破棄されます。新方式で追加した編集は旧DBに反映されません。",
+  "projectSelectLegacySqliteButton": "旧SQLiteを選ぶ",
+  "projectErrMustBeLegacySqlite": "旧SQLiteを選んでください。",
+  "projectListTitle": "プロジェクト一覧",
+  "projectEvalSampleHint": "評価用サンプルまたはコピーを使ってください。作品ZIPは無圧縮で最大64 MiBです。",
+  "projectMigrateFromLegacy": "旧SQLiteから移行",
+  "projectImportZip": "作品ZIPを取り込む",
+  "projectInspectPreservedLegacy": "保全した旧DBを確認",
+  "projectReinspectList": "一覧を再検査",
+  "projectPendingMigrations": "未登録の移行 {count} 件。同じ旧SQLiteを選び、再試行できます。",
+  "@projectPendingMigrations": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "projectEmptyList": "登録済みプロジェクトはありません。「新規プロジェクト作成」からゼロから作品を書き始めるか、旧SQLite・作品ZIPを取り込んでください。",
+  "projectRejectedHeader": "参照不能・破損・衝突",
+  "projectItemTitle": "{name}のプロジェクト",
+  "@projectItemTitle": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "projectDuplicateSuffix": "（同名 {index}）",
+  "@projectDuplicateSuffix": {
+    "placeholders": {
+      "index": {}
+    }
+  },
+  "projectItemSubtitle": "作品 {name}\n{status}",
+  "@projectItemSubtitle": {
+    "placeholders": {
+      "name": {},
+      "status": {}
+    }
+  },
+  "projectStatusSelected": "選択中・登録済み",
+  "projectStatusRegistered": "登録済み",
+  "projectDetailsTooltip": "プロジェクトの詳細",
+  "projectDetailsBody": "プロジェクトID {id}\n作品ID {workId}\n保存先 {path}",
+  "@projectDetailsBody": {
+    "placeholders": {
+      "id": {},
+      "path": {},
+      "workId": {}
+    }
+  },
+  "projectExportZipTooltip": "作品ZIPを書き出す",
+  "projectNoticeZipExported": "作品ZIPを書き出しました。",
+  "projectMigrationPreviewTitle": "旧ライブラリの移行プレビュー",
+  "projectLegacyNovelAppDesc": "旧小説アプリのSQLite（識別子 0、版 10）",
+  "projectDirectMigrationCounts": "作品 {works} 件、文書 {documents} 件をすべて移行します。",
+  "@projectDirectMigrationCounts": {
+    "placeholders": {
+      "documents": {},
+      "works": {}
+    }
+  },
+  "projectDirectMigrationPreserve": "分類、旧ID、旧版番号、日時、追加列を原値で保存します。",
+  "projectDirectMigrationMetadata": "共有メタデータ {count} 件は元の取込一式で保全します。",
+  "@projectDirectMigrationMetadata": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "projectDirectMigrationDedup": "同じバックアップは再登録しません。異なるバックアップは別の取込として扱います。",
+  "projectNoWorksToMigrate": "移行対象の作品がありません。",
+  "projectLegacyDeskSqlite": "創作机旧SQLite",
+  "projectSqliteFormatHeader": "{label}（識別子 {appId}、版 {version}）",
+  "@projectSqliteFormatHeader": {
+    "placeholders": {
+      "appId": {},
+      "label": {},
+      "version": {}
+    }
+  },
+  "projectCannotMigrateInvalid": "形式、版またはデータの整合性を確認できないため、移行できません。",
+  "projectLegacyCounts": "作品 {works} 件、文書 {documents} 件、履歴 {revisions} 件、下書き {drafts} 件。",
+  "@projectLegacyCounts": {
+    "placeholders": {
+      "documents": {},
+      "drafts": {},
+      "revisions": {},
+      "works": {}
+    }
+  },
+  "projectCrossRefCounts": "作品間参照 {cross} 件、未解決 {unresolved} 件。",
+  "@projectCrossRefCounts": {
+    "placeholders": {
+      "cross": {},
+      "unresolved": {}
+    }
+  },
+  "projectWorkMigrationEntry": "作品 {name}（{id}）\n{status}",
+  "@projectWorkMigrationEntry": {
+    "placeholders": {
+      "id": {},
+      "name": {},
+      "status": {}
+    }
+  },
+  "projectWorkRegisterSeparate": "個別のプロジェクトとして登録",
+  "projectWorkDestinationUnset": "移行先未確定",
+  "projectIssueCheck": "検査 {code}",
+  "@projectIssueCheck": {
+    "placeholders": {
+      "code": {}
+    }
+  },
+  "projectIssueMigration": "移行 {code}",
+  "@projectIssueMigration": {
+    "placeholders": {
+      "code": {}
+    }
+  },
+  "projectTempSpaceEstimate": "一時領域の目安 {mib} MiB。作品ZIPの上限は64 MiBです。",
+  "@projectTempSpaceEstimate": {
+    "placeholders": {
+      "mib": {}
+    }
+  },
+  "projectMigrationNonDestructiveNote": "元のSQLiteを変更せず、評価版の保存領域へ作品フォルダーと作品別SQLiteを作成します。",
+  "projectMigrateAllButton": "全作品を移行する",
+  "projectErrInvalidActiveRange": "作品ZIPエクスポート／データ整合性検証を停止しました（診断コード: invalid_active_range）。本文と有効な装飾・参照範囲の位置が一致しない箇所があるため、破損防止のため処理を中断しました。元の作品データは変更されていません。該当文書の装飾・参照状態を確認してください。",
+  "projectCreateNewButton": "新規プロジェクト作成",
+  "projectCreateTitle": "新規プロジェクト作成",
+  "projectCreateDescription": "新しい作品プロジェクトを作成します。プロジェクト名と作品名は共通の表示名として保存されます。",
+  "projectNameFieldLabel": "プロジェクト名（作品名）",
+  "projectNameFieldHint": "例：新しい物語",
+  "projectCreateAction": "作成",
+  "projectNoticeCreated": "新しいプロジェクト「{name}」を作成しました。",
+  "@projectNoticeCreated": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "projectErrNameEmpty": "プロジェクト名（作品名）を入力してください。",
+  "projectErrNameTooLong": "プロジェクト名（作品名）は120文字以内で入力してください。",
+  "projectErrNameControlChars": "制御文字（改行やタブ等）は名前に使用できません。",
+  "projectMenuTooltip": "プロジェクト管理メニュー",
+  "projectActionRename": "名称変更",
+  "projectActionUnregister": "登録解除",
+  "projectActionDelete": "削除（復元可能）",
+  "projectRenameTitle": "プロジェクト名（作品名）の変更",
+  "projectRenameDescription": "プロジェクトと作品の表示名を変更します。本文・履歴・参照・識別子・保存フォルダは変更されません。",
+  "projectRenameAction": "変更",
+  "projectNoticeRenamed": "プロジェクト名を「{name}」へ変更しました。",
+  "@projectNoticeRenamed": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "projectUnregisterTitle": "プロジェクトの登録解除",
+  "projectUnregisterBody": "「{name}」を一覧から登録解除します。作品データは削除されません。後から「登録解除済み」一覧より再登録できます。",
+  "@projectUnregisterBody": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "projectUnregisterAction": "登録解除する",
+  "projectNoticeUnregistered": "「{name}」を一覧から登録解除しました（作品データは保持されています）。",
+  "@projectNoticeUnregistered": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "projectUnregisteredListButton": "登録解除済み（{count}）",
+  "@projectUnregisteredListButton": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "projectUnregisteredListTitle": "登録解除済みプロジェクト",
+  "projectUnregisteredListEmpty": "登録解除済みのプロジェクトはありません。",
+  "projectReregisterAction": "再登録",
+  "projectNoticeReregistered": "「{name}」を再登録しました。",
+  "@projectNoticeReregistered": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "projectDeleteTitle": "プロジェクトを削除（復元可能）",
+  "projectDeleteBody": "「{name}」を削除済み一覧へ移動します。一覧から非表示になりますが、作品DB・本文・履歴は保全領域に残され、いつでも復元できます（登録解除とは異なり削除済み扱いになります）。",
+  "@projectDeleteBody": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "projectDeleteDraftWarning": "注意：このプロジェクトには未確定の下書きが {count} 件あります。削除後も下書きは保持されますが、必要に応じて先に保存してください。",
+  "@projectDeleteDraftWarning": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "projectDeleteAction": "削除する",
+  "projectNoticeDeleted": "「{name}」を削除しました（削除済み一覧から復元できます）。",
+  "@projectNoticeDeleted": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "projectTrashListButton": "削除済み（{count}）",
+  "@projectTrashListButton": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "projectTrashListTitle": "削除済みプロジェクト（復元可能）",
+  "projectTrashListNote": "誤操作による作品消失を防ぐため、削除済みプロジェクトは自動で完全消去されません。必要なプロジェクトは「復元」から元の状態へ戻せます。",
+  "projectTrashListEmpty": "削除済みのプロジェクトはありません。",
+  "projectRestoreAction": "復元",
+  "projectNoticeRestored": "「{name}」を復元しました。",
+  "@projectNoticeRestored": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "csSummaryDraftingNotApplicable": "作業中（適用不可）",
+  "csSummaryDigestMismatch": "ダイジェスト不一致（操作停止）",
+  "csSummaryHasConflict": "競合あり（確認が必要）",
+  "csSummaryNoProposals": "提案なし",
+  "csSummaryPending": "未判断",
+  "csSummaryInProgress": "処理中（確定 {confirmed}/{total}）",
+  "@csSummaryInProgress": {
+    "placeholders": {
+      "confirmed": {},
+      "total": {}
+    }
+  },
+  "refImpactPreexistingRangeLost": "適用前から既に「範囲消失」状態です。",
+  "refImpactPreexistingNeedsReview": "適用前から既に「要確認」状態です。",
+  "refImpactFullyCovered": "選択された変更範囲に完全に含まれるため、参照範囲が失われます（自動再接続は行いません）。",
+  "refImpactOverlapped": "選択された変更箇所と重なるため「要確認」となります（自動再接続は行いません）。",
+  "refImpactBoundaryInvalid": "追従後の書記素境界または引用文字列が一致しないため「要確認」となります。",
+  "refImpactMaintainedNoShift": "位置変更なしで維持されます。",
+  "refImpactMaintainedShifted": "位置を {shift}（UTF-16コード単位）追従して維持されます。",
+  "@refImpactMaintainedShifted": {
+    "placeholders": {
+      "shift": {}
+    }
+  },
+  "reviewNoticeDrafting": "この変更セットは作業中（drafting）のため適用できません。",
+  "reviewNoticeDigestInvalid": "提出済み変更セットのダイジェストまたは本文blobが改ざん・破損しています。",
+  "reviewNoticeHistoryInconsistent": "作者判断履歴に不整合が検出されました: {detail}",
+  "@reviewNoticeHistoryInconsistent": {
+    "placeholders": {
+      "detail": {}
+    }
+  },
+  "reviewNoticeProposedBlobMismatch": "提案本文blobのSHA-256が一致しません。",
+  "reviewNoticeBaseBlobMismatch": "基準本文blobのSHA-256が一致しません。",
+  "reviewNoticeTicketAdvanced": "変更セット提出後にプロジェクト世代が更新されています（基準 ticket={baseTicket} / 現在 ticket={liveTicket}）。対象文書自体の一致を必ず確認してください。",
+  "@reviewNoticeTicketAdvanced": {
+    "placeholders": {
+      "baseTicket": {},
+      "liveTicket": {}
+    }
+  },
+  "reviewNoticeParentFolderInvalid": "配置先フォルダが無効です: {detail}",
+  "@reviewNoticeParentFolderInvalid": {
+    "placeholders": {
+      "detail": {}
+    }
+  },
+  "reviewNoticeCreateAlreadyRegistered": "この新規文書作成案はすでに正式登録されています。",
+  "reviewNoticeDraftBaseBlocked": "下書き基準の提案は自動適用できません。作者が原稿を確定してから再提案してください。",
+  "reviewNoticeDbDraftExists": "対象文書に未確定の下書き（{count}件）がDBに存在します。保存または下書き解消後に実行してください。",
+  "@reviewNoticeDbDraftExists": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "reviewNoticeNullMismatch": "対象文書の本文NULL状態が提案基準と一致しません。",
+  "reviewNoticeBodyChanged": "対象文書の現在本文が提案基準から変更されています（自動上書きは行いません）。",
+  "reviewNoticeRevisionMismatch": "対象文書の現在リビジョン（rev {currentRev}）が提案基準（rev {baseRev}）と異なります。",
+  "@reviewNoticeRevisionMismatch": {
+    "placeholders": {
+      "baseRev": {},
+      "currentRev": {}
+    }
+  },
+  "reviewNoticeRefWarnings": "リンク・アンカー {count} 件が「要確認」または「範囲消失」になります（自動再接続は行いません）。",
+  "@reviewNoticeRefWarnings": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "reviewNoticeNotationImpact": "ルビ・傍点記法への影響が検出されました（構文警告 {invalidCount} 件、有効記法消失 {lostCount} 件）。",
+  "@reviewNoticeNotationImpact": {
+    "placeholders": {
+      "invalidCount": {},
+      "lostCount": {}
+    }
+  },
+  "reviewNoticeCapacityExceed": "データベース容量（{mib} MiB）が作品交換ZIP上限（64 MiB）に達するか超過する見込みです。操作自体は継続できますが、ZIP書き出しができなくなる可能性があります。",
+  "@reviewNoticeCapacityExceed": {
+    "placeholders": {
+      "mib": {}
+    }
+  },
+  "reviewNoticeCapacityWarn": "データベース容量（{mib} MiB）が作品交換ZIP上限（64 MiB）に近づいています。",
+  "@reviewNoticeCapacityWarn": {
+    "placeholders": {
+      "mib": {}
+    }
+  },
+  "reviewNoticeWorkMissing": "対象作品が存在しません。",
+  "reviewNoticeWorkTrashed": "対象作品がごみ箱へ移動されているため操作できません。",
+  "reviewNoticeFolderMissing": "対象フォルダが存在しません。",
+  "reviewNoticeDocMissing": "対象文書が存在しません。",
+  "reviewNoticeNodeWorkKindMismatch": "対象ノードの所属作品または種別が一致しません。",
+  "reviewNoticeFolderTrashed": "対象フォルダがごみ箱へ移動されています。",
+  "reviewNoticeDocTrashed": "対象文書がごみ箱へ移動されています。",
+  "reviewNoticeFolderCycle": "フォルダの親子関係に循環が検出されました。",
+  "reviewNoticeAncestorInvalid": "祖先フォルダの整合性が不正です。",
+  "reviewNoticeAncestorTrashed": "親または祖先フォルダがごみ箱へ移動されているため操作できません。",
+  "reviewNoticeReuseDeletedMismatch": "以前作成された文書の復元状態（deleted=1）が一致しません。",
+  "reviewNoticeReuseWorkKindMismatch": "以前作成された文書の所属作品または種別が提案と一致しません。",
+  "reviewNoticeReuseParentChanged": "以前作成された文書の配置先フォルダが提案時の配置先から変更されているため再適用できません。",
+  "reviewNoticeReuseTitleChanged": "以前作成された文書のタイトルが変更されているため再適用できません。",
+  "reviewNoticeReuseBodyChanged": "以前作成された文書の本文が編集されているため、安全のため再適用を停止しました。",
+  "reviewNoticeReuseDraftExists": "以前作成された文書に未確定の下書きがあるため再適用できません。",
+  "reviewNoticePositionOutOfRange": "指定された配置位置（{position}）が現在のフォルダ内件数（0〜{maxCount}）の範囲外です。無言で末尾配置せず停止しました。",
+  "@reviewNoticePositionOutOfRange": {
+    "placeholders": {
+      "maxCount": {},
+      "position": {}
+    }
+  },
+  "reviewNoticeGuiComposing": "IMEで日本語変換中です。変換を確定してから実行してください。",
+  "reviewNoticeGuiSaving": "保存処理が実行中です。完了してから再試行してください。",
+  "reviewNoticeGuiSaveFailed": "対象文書で保存エラーが発生しています。エラーを解消してから実行してください。",
+  "reviewNoticeGuiRecoveredDraft": "対象文書に未確定の復旧下書きがあります。保存または破棄してから実行してください。",
+  "reviewNoticeGuiDirty": "対象文書に未保存の編集内容があります。現在の原稿を保持するか、保存後に再確認してください。",
+  "reviewNoticeGuiRevMismatch": "エディタの基準リビジョン（rev {editorRev}）がDB最新（rev {dbRev}）と一致しません。",
+  "@reviewNoticeGuiRevMismatch": {
+    "placeholders": {
+      "dbRev": {},
+      "editorRev": {}
+    }
+  },
+  "reviewNoticeGuiBodyMismatch": "エディタ上の本文とDB確定本文が一致しません。",
+  "reviewNoticeGuiRefsMismatch": "エディタ上の参照・アンカー情報がDB確定状態と一致しません。",
+  "reviewNoticeDiffTokensExceeded": "変更行数が部分採用の安全上限（{limit} トークン）を超えたため、部分採用を停止しました。全文適用または手動編集をご利用ください。",
+  "@reviewNoticeDiffTokensExceeded": {
+    "placeholders": {
+      "limit": {}
+    }
+  },
+  "reviewNoticeDiffStepsExceeded": "差分探索が安全上限（{limit} ステップ）を超えたため、部分採用を停止しました。全文適用または手動編集をご利用ください。",
+  "@reviewNoticeDiffStepsExceeded": {
+    "placeholders": {
+      "limit": {}
+    }
+  },
+  "replaceBlockedEmptySearch": "検索文字列を入力してください。",
+  "replaceBlockedSameText": "検索文字列と置換後の文字列が同じです。",
+  "replaceBlockedInvalidUnicode": "検索・置換文字列のUnicode境界が不正です。",
+  "replaceBlockedMidGrapheme": "「{name}」に文字の途中で一致する箇所があります。",
+  "@replaceBlockedMidGrapheme": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "replaceBlockedHasDraft": "「{name}」に下書きがあります。保存または競合の解消後にやり直してください。",
+  "@replaceBlockedHasDraft": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "replaceBlockedLinkOverlap": "「{name}」のリンク・アンカーに重なる一致があります。範囲を確認してください。",
+  "@replaceBlockedLinkOverlap": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "replaceBlockedLinkBoundary": "「{name}」のリンク・アンカーの境界を維持できません。",
+  "@replaceBlockedLinkBoundary": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "replaceBlockedDocChanged": "プレビュー後に文書または版が変わりました。もう一度プレビューしてください。",
+  "replaceBlockedHistoryChanged": "文書または現在の版が変わりました。履歴を開き直してください。",
+  "defaultExportDbFilename": "創作机.db",
+  "defaultRescueTxtFilename": "未保存原稿.txt",
+  "historyDiagEventScopeMismatch": "イベント {eventId} の所属変更セットまたは提案IDが一致しません。",
+  "@historyDiagEventScopeMismatch": {
+    "placeholders": {
+      "eventId": {}
+    }
+  },
+  "historyDiagEventTargetMissing": "イベント {eventId} が存在しないまたは後続のイベント {targetEventId} を参照しています。",
+  "@historyDiagEventTargetMissing": {
+    "placeholders": {
+      "eventId": {},
+      "targetEventId": {}
+    }
+  },
+  "historyDiagConflictOutcomeInvalid": "conflict_blocked イベント {eventId} の outcome が不正です。",
+  "@historyDiagConflictOutcomeInvalid": {
+    "placeholders": {
+      "eventId": {}
+    }
+  },
+  "historyDiagInvalidTransition": "イベント {eventId} ({operation}) が不正な状態 {state} から実行されています。",
+  "@historyDiagInvalidTransition": {
+    "placeholders": {
+      "eventId": {},
+      "operation": {},
+      "state": {}
+    }
+  },
+  "historyDiagUndoMismatch": "イベント {eventId} (undo) の状態または対象イベントが整合しません。",
+  "@historyDiagUndoMismatch": {
+    "placeholders": {
+      "eventId": {}
+    }
+  },
+  "historyDiagRedoMismatch": "イベント {eventId} (redo) の状態または対象イベントが整合しません。",
+  "@historyDiagRedoMismatch": {
+    "placeholders": {
+      "eventId": {}
+    }
+  },
+  "historyDiagConfirmTargetMismatch": "イベント {eventId} (confirm) の対象イベントが最新と一致しません。",
+  "@historyDiagConfirmTargetMismatch": {
+    "placeholders": {
+      "eventId": {}
+    }
+  },
+  "historyDiagUnconfirmTargetMismatch": "イベント {eventId} (unconfirm) の対象イベントが最新と一致しません。",
+  "@historyDiagUnconfirmTargetMismatch": {
+    "placeholders": {
+      "eventId": {}
+    }
+  },
+  "historyDiagUnknownOperation": "未知の操作種別です: {operation}",
+  "@historyDiagUnknownOperation": {
+    "placeholders": {
+      "operation": {}
+    }
+  },
+  "historyDiagNonPendingWithoutEvents": "イベント0件の提案 {proposalId} に非pendingの状態行が存在します。",
+  "@historyDiagNonPendingWithoutEvents": {
+    "placeholders": {
+      "proposalId": {}
+    }
+  },
+  "historyDiagProjectionMismatch": "提案 {proposalId} の状態投影テーブルがイベント履歴の再構築結果と一致しません。",
+  "@historyDiagProjectionMismatch": {
+    "placeholders": {
+      "proposalId": {}
+    }
+  },
+  "partialApplyErrNoChanges": "変更案と基準本文に差分がありません。",
+  "partialApplyErrEmptySelection": "適用する変更箇所を1件以上選択してください。",
+  "partialApplyErrUnknownHunkId": "不明な変更箇所IDが指定されました: {hunkId}",
+  "@partialApplyErrUnknownHunkId": {
+    "placeholders": {
+      "hunkId": {}
+    }
+  },
+  "partialApplyErrUnsupported": "この変更案は部分採用できません。全文適用または手動編集をご利用ください。",
+  "partialApplyErrInvalidHunkRange": "選択された変更範囲が重複または不正な順序です。",
+  "partialApplyErrGraphemeBoundary": "選択された変更箇所の境界が書記素クラスタの途中にあるため自動適用を停止しました。",
+  "partialApplyErrCrlfFusion": "部分採用の境界で単独のCRとLFが結合して改行種別が変化するため自動適用を停止しました。",
+  "partialApplyErrFullApplyMismatch": "全選択の合成結果が提案本文と一致しませんでした。安全のため停止しました。",
+  "partialApplyErrResultGraphemeFusion": "部分採用の連結境界で結合文字または書記素が融合するため自動適用を停止しました。"
+}

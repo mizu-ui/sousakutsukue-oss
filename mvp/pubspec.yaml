@@ -1,0 +1,31 @@
+name: mvp
+description: "Offline novel writing and creative project management editor (Sousakutsukue)"
+publish_to: 'none'
+version: 0.1.3-alpha.1+4
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: any
+  sqlite3: 3.9.1
+  path_provider: 2.1.6
+  file_selector: 1.1.0
+  crypto: 3.0.8
+  characters: 1.4.1
+  uuid: 4.6.0
+  ffi: 2.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  generate: true
